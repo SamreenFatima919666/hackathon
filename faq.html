@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>FAQ | Resume Builder</title>
+    <style>
+        body { background-color: #f8f9fa; }
+        .faq-header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #eef2ff;
+            color: #4f46e5;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="faq-header text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Frequently Asked Questions</h1>
+            <p class="lead">Aapke sawalaat, hamare jawabaat.</p>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="accordion shadow-sm" id="faqAccordion">
+                   <div class="accordion shadow-sm" id="resumeFAQ">
+    <div class="accordion-item mb-2 border-0 shadow-sm rounded">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                What is a CV?
+            </button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#resumeFAQ">
+            <div class="accordion-body text-secondary">
+                CV is an abbreviation of the Latin words 'curriculum vitae', which mean 'life course'. A professional CV provides a summary and a good overview of someone's life, including education, skills, and qualities.
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item mb-2 border-0 shadow-sm rounded">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                What should I include in my curriculum vitae?
+            </button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#resumeFAQ">
+            <div class="accordion-body text-secondary">
+                Your CV should contain information relevant to your potential employer. It must include:
+                <ul class="mt-2">
+                    <li>Personal and contact details</li>
+                    <li>Education and qualifications</li>
+                    <li>Work experience</li>
+                    <li>Skills and interests</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item mb-2 border-0 shadow-sm rounded">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                What is a chronological CV?
+            </button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#resumeFAQ">
+            <div class="accordion-body text-secondary">
+                The chronological CV lists time-based entries (like jobs and studies) in reverse order — your latest experience first.
+            </div>
+        </div>
+    </div>
+</div>                   <a href="dashboard.html" class="btn btn-outline-secondary mt-2">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+</body>
+</html>

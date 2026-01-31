@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume_Builder | Pro Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="navbar-custom sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center shadow-lg">
+                        <span class="text-white font-bold text-xl">R</span>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-slate-800">Resume<span class="text-indigo-600">Build</span></span>
+                </a>
+                
+                <div class="hidden md:flex space-x-8 font-medium" id="navLinks">
+                    <a href="#pageHeader" class="nav-item">Home</a>
+                    <a href="resume-foam.html" class="nav-item">Create Resume</a>
+  <a href="login.html"  class="nav-item">Login</a>
+                    <a href="signup.html"  class="nav-item">signup</a>
+                    <a href="resume-preview.html"  class="nav-item">resume preview</a>
+                    <a href="faq.html" class="nav-item">FAQ</a>
+                </div>
+
+                <button class="md:hidden text-2xl focus:outline-none" id="menuToggle" aria-label="Toggle Menu">
+                    <span id="menuIcon">&#9776;</span>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 p-4 space-y-4 shadow-lg">
+            <a href="#pageHeader" class="block font-medium">Home</a>
+            <a href="Form.html" class="block font-medium">Create Resume</a>
+            <a href="#templates" class="block font-medium">Templates</a>
+            <a href="faq.html" class="block font-medium">FAQ</a>
+        </div>
+    </nav>
+
+    <header id="pageHeader" class="gradient-bg py-24 px-4 text-center text-white">
+        <div class="max-w-3xl mx-auto animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Build a Resume <br><span class="text-indigo-200  ">That Works.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-indigo-100 mb-10 opacity-90">
+                Land your dream job with recruiter-tested templates. Fast, free, and professional.
+            </p>
+            <a href="resume-foam.html" class="btn-main">
+                Get Started — It's Free
+            </a>
+        </div>
+    </header>
+
+    <section id="templates" class="py-24 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Choose Your Canvas</h2>
+            <div class="h-1.5 w-20 bg-indigo-600 mx-auto rounded-full"></div>
+        </div>
+        
+     
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+    <div class="template-card group">
+        <img src="./images.jfif" alt="Template 1" class="template-img">
+        <div class="template-overlay">
+            <button class="bg-indigo-600 text-white p-4 rounded-full shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="template-card group">
+        <img src="./images (3).jfif" alt="Template 2" class="template-img">
+        <div class="template-overlay">
+            <button class="bg-indigo-600 text-white p-4 rounded-full shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="template-card group">
+        <img src="./images (2).jfif" alt="Template 3" class="template-img">
+        <div class="template-overlay">
+            <button class="bg-indigo-600 text-white p-4 rounded-full shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                </svg>
+            </button>
+        </div>
+    </div>
+</div>
+    </section>
+<section id="contact" class="py-16 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        
+        <div id="formContainer" class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl max-w-lg mx-auto">
+            
+            <form id="contactForm" class="space-y-5 text-left">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 text-center">Contact Us</h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1 ml-1">Full Name</label>
+                        <input type="text" id="nameInput" placeholder="e.g. Ali Khan" class="contact-input" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1 ml-1">Email Address</label>
+                        <input type="email" id="emailInput" placeholder="ali@example.com" class="contact-input" required>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1 ml-1">Your feedback</label>
+                    <textarea id="feedbackInput" rows="4" placeholder="you can give a feedback here" class="contact-input" required></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-4 rounded-2xl hover:bg-indigo-700 active:scale-[0.98] transition-all shadow-lg shadow-indigo-200">
+                    Send Message
+                </button>
+            </form>
+
+            <div id="successMessage" class="hidden py-10 animate-fade-in">
+                <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                    ✓
+                </div>
+                <h2 class="text-2xl font-bold text-slate-800">Shukriya!</h2>
+                <p class="text-slate-500 mt-2">Aapka feedback humein mil gaya hai.</p>
+                <button onclick="showFormAgain()" class="mt-6 text-indigo-600 font-medium hover:underline">
+                    Send another message
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<div id="resumeList" class="space-y-4 mt-8 max-w-4xl mx-auto"></div>
+
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
